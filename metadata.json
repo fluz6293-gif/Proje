@@ -1,0 +1,7 @@
+{
+  "name": "LinguAI - Prática de Idiomas",
+  "description": "Um aplicativo gamificado para aprender francês com IA, incluindo chat de roleplay, biblioteca de artigos, cartões de repetição espaçada e uma trilha de aprendizado interativa.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
